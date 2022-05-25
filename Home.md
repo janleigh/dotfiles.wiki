@@ -27,3 +27,31 @@
    </a>
    <br>
 </div>
+
+# :sparkles: <samp>STAR HISTORY</samp>
+<a target="_blank" href="https://starchart.cc/janleigh/dotfiles">
+      <img alt="" align="center" width="100%" src="https://starchart.cc/janleigh/dotfiles.svg"/>
+</a>
+
+# :money_with_wings: <samp>TIP JAR</samp>
+ If you enjoyed it and would like to show your appreciation, you may want to tip me here.
+
+   It is never required but always appreciated. Thanks from the bottom of my heart!
+
+   |  Donate With  |                      Address                       |
+   | :-----------: | :------------------------------------------------: |
+   |     Ko-fi     |     [Click Here](https://ko-fi.com/M4M272EAY)      |
+   |    PayPal     | [Click Here](https://paypal.me/JanLeighAugustineM) |
+
+# :tada: <samp>ACKNOWLEDGEMENTS</samp>
+
+   - **Inspiration**
+      - [owl4ce](https://github.com/owl4ce) for the README style.
+
+   - **Contributors**
+      - [flyingcakes85](https://github.com/flyingcakes85) for the **OLD** 1920x1080 eww config. 
+      - [Deathemon](https://github.com/Deathemonic) for the dynamic music player and network support. ***(Note by [Deathemon](https://github.com/Deathemonic): I also edit this wiki)***
+
+         <a href="https://github.com/janleigh/dotfiles/graphs/contributors">
+            <img src="https://contrib.rocks/image?repo=janleigh/dotfiles"/>
+         </a>
