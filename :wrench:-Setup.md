@@ -1,6 +1,4 @@
-# :wrench: <samp>SETUP</samp>
-
-   This is step-by-step how to install these dotfiles. Just [R.T.F.M](https://en.wikipedia.org/wiki/RTFM).
+   This is a step-by-step how to install these dotfiles. Just [R.T.F.M](https://en.wikipedia.org/wiki/RTFM).
 
    First of all, this repository contains submodules. Ensure they are updated before installing.
    ```sh
