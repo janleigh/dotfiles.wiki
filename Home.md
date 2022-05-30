@@ -1,6 +1,6 @@
 # :herb: <samp>INFORMATION</samp> <img alt="" align="right" src="https://badges.pufler.dev/visits/janleigh/dotfiles?style=for-the-badge&color=A7D9B2&logoColor=white&labelColor=1C2325"/>
 
-   <img src="https://github.com/janleigh/dotfiles/blob/master/.github/assets/rice.png?raw=true" alt="Rice Preview" align="right" width="400px">
+   <img src="https://github.com/janleigh/dotfiles/blob/master/.github/assets/showcase.png?raw=true" alt="Rice Preview" align="right" width="400px">
 
    Thanks for dropping by! This is my personal repository of my dotfiles.
 
@@ -8,7 +8,7 @@
 
    Here are more information about my setup:
 
-   - **OS:** [Arch Linux](https://archlinux.org)
+   - **OS:** [EndeavourOS](https://endeavouros.com/)
    - **WM:** [bspwm](https://github.com/baskerville/bspwm)
    - **Terminal:** [alacritty](https://github.com/alacritty/alacritty)
    - **Shell:** [zsh](https://www.zsh.org/)
@@ -50,7 +50,7 @@
 
    - **Contributors**
       - [flyingcakes85](https://github.com/flyingcakes85) for the **OLD** 1920x1080 eww config. 
-      - [Deathemon](https://github.com/Deathemonic) for the dynamic music player and network support. ***(Note by [Deathemon](https://github.com/Deathemonic): I also edit this wiki)***
+      - [Deathemon](https://github.com/Deathemonic) for the dynamic music player, network support of the dashboard and maintaining the wiki.
 
          <a href="https://github.com/janleigh/dotfiles/graphs/contributors">
             <img src="https://contrib.rocks/image?repo=janleigh/dotfiles"/>
